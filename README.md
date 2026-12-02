@@ -6,13 +6,6 @@
 
 <br/>
 
-Self-taught systems programmer. I spend most of my time close to the metal: reading disassembly,
-taking binaries apart to see what they *actually* do, and writing C, C++ and Rust that respects
-the machine underneath.
-
-Away from the debugger I read philosophy and theology. Different subject, same habit: trace it
-back to first principles, and don't trust what you can't verify.
-
 <br/>
 
 <picture>
